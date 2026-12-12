@@ -72,20 +72,20 @@
     "score": 4
   },
   "AMZN": {
-    "label": "BUY",
-    "score": 2
-  },
-  "NVDA": {
     "label": "HOLD",
     "score": 1
+  },
+  "NVDA": {
+    "label": "BUY",
+    "score": 2
   },
   "META": {
     "label": "BUY",
     "score": 3
   },
   "TSLA": {
-    "label": "HOLD",
-    "score": 1
+    "label": "BUY",
+    "score": 2
   },
   "BRK-B": {
     "label": "HOLD",
@@ -96,8 +96,8 @@
     "score": 2
   },
   "V": {
-    "label": "BUY",
-    "score": 3
+    "label": "HOLD",
+    "score": 0
   },
   "AZN.ST": {
     "label": "BUY",
@@ -236,8 +236,8 @@
     "score": 1
   },
   "AVGO": {
-    "label": "HOLD",
-    "score": -1
+    "label": "BUY",
+    "score": 3
   },
   "LLY": {
     "label": "BUY",
@@ -249,15 +249,15 @@
   },
   "MA": {
     "label": "HOLD",
-    "score": 0
+    "score": 1
   },
   "UNH": {
     "label": "BUY",
     "score": 4
   },
   "XOM": {
-    "label": "BUY",
-    "score": 4
+    "label": "HOLD",
+    "score": 1
   },
   "ORCL": {
     "label": "BUY",
@@ -269,7 +269,7 @@
   },
   "NFLX": {
     "label": "BUY",
-    "score": 4
+    "score": 3
   },
   "HD": {
     "label": "BUY",
@@ -277,7 +277,7 @@
   },
   "PG": {
     "label": "HOLD",
-    "score": 1
+    "score": 0
   },
   "JNJ": {
     "label": "BUY",
@@ -288,24 +288,24 @@
     "score": 3
   },
   "ABBV": {
-    "label": "HOLD",
-    "score": 1
+    "label": "BUY",
+    "score": 2
   },
   "KO": {
     "label": "BUY",
     "score": 2
   },
   "CVX": {
-    "label": "BUY",
-    "score": 4
+    "label": "HOLD",
+    "score": 1
   },
   "CRM": {
     "label": "BUY",
     "score": 3
   },
   "AMD": {
-    "label": "HOLD",
-    "score": 1
+    "label": "BUY",
+    "score": 2
   },
   "CSCO": {
     "label": "BUY",
@@ -329,11 +329,11 @@
   },
   "WFC": {
     "label": "BUY",
-    "score": 2
+    "score": 3
   },
   "DIS": {
     "label": "BUY",
-    "score": 2
+    "score": 3
   },
   "NKE": {
     "label": "HOLD",
@@ -352,8 +352,8 @@
     "score": 3
   },
   "TXN": {
-    "label": "BUY",
-    "score": 2
+    "label": "HOLD",
+    "score": 1
   },
   "VZ": {
     "label": "BUY",
@@ -361,15 +361,15 @@
   },
   "T": {
     "label": "HOLD",
-    "score": -1
+    "score": 0
   },
   "CMCSA": {
     "label": "HOLD",
     "score": 1
   },
   "HON": {
-    "label": "BUY",
-    "score": 3
+    "label": "HOLD",
+    "score": 0
   },
   "BA": {
     "label": "HOLD",
@@ -384,167 +384,167 @@
     "score": 2
   },
   "MS": {
-    "label": "HOLD",
-    "score": 1
+    "label": "BUY",
+    "score": 2
   },
   "AXP": {
     "label": "BUY",
     "score": 2
   },
   "UNP": {
-    "label": "HOLD",
-    "score": 1
+    "label": "BUY",
+    "score": 2
   },
   "_geopolitical_seen": [
-    "Bank of America warns a 5-year S&P 500 buying wave is running out of steam",
-    "Why Is CEVA (CEVA) Stock Down Today? AI Chip Selloff Drags Shares",
-    "Nvidia is about 6% of the S&P 500. If Jensen Huang is ousted, there’s no clear successor — could chaos hit portfolios?",
-    "Why stocks had their best Monday since 2020",
-    "Prediction: These 3 Consumer Stocks Will Beat the S&P 500 Over the Next 10 Years",
-    "Review & Preview: Hawkish Hike",
-    "U.S. stock futures turn sharply lower as Nscale delay sparks AI funding fears",
-    "Stock Market Today: Indexes Log Best Thanksgiving Week In 18 Years",
-    "Stock Market Today: Major Indexes, AI Players Slide After Anthropic's Debut (Live Coverage)",
     "Wells Fargo Eyes Fifth Straight Year of Gains for S&P 500 In 2027, Expects Bull Market To Continue",
-    "If a Stock Market Crash Is Coming, Warren Buffett Says This Is the Best Move Investors Should Make",
-    "The Dividend Aristocrats Demand 25 Straight Years of Raises. SCHD Charges 0.06% and Returned 66.74% Over Five Years to the Aristocrats’ 45.1%",
-    "Cyber Monday and the fight inside the White House over Nvidia",
-    "Dow Jones Futures: Nasdaq Dives 5.5%, Nvidia, Sandisk, CoreWeave, SpaceX Plunge, But Sell-Off Spreads Beyond AI",
-    "Three money managers who won't touch crypto, and one who will",
-    "US Equity Indexes Rise as Jensen Huang's Return to Nvidia Guardrails AI Trade While Investors Slice Growth Exposure This Week",
-    "Is Chevron Stock A Real Bargain?",
-    "Innio NV (INIO) Suddenly Gets Hammered. What Went Wrong?",
-    "Wall Street's fear gauge is plummeting, signaling a calmer stock market ahead",
-    "Sozzi: Anthropic’s IPO Surges; Is AMD’s Pullback a Buy?",
-    "Why one Nvidia bull keeps less tech than the S&P 500",
-    "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference",
-    "Stock Market Today: Dow Dives As Nvidia Makes Huang Decision; These AI Plays Plunge (Live Coverage)",
-    "Why investors should care about the 10-year yield",
     "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
-    "S&P 500 Plunges, Wall Street Fears Circuit Breaker, Just One Day After Trump Celebrated Record Highs",
-    "Take-Two Stock Fell 6% Before GTA 6 Won GOTY: Will It Rebound?",
-    "Update: US Equity Indexes Rebound, Treasury Yields Rise Following Blowout Jobs Report",
-    "I'm Not Worried About a Bear Market in 2027. Here's Why.",
     "Review & Preview: Gratitude Trade",
-    "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High",
-    "Dow Jones Futures Rise; Market Goes On Wild Ride As Nasdaq Slashes Losses",
-    "Is Bitcoin a Good Investment for Building Wealth After a 50% Drop?",
-    "Stock Market Today, Nov. 16: IREN Slides as Neocloud Weakness and Tech Sector Selling Put Pressure on Shares",
-    "3 Reasons Bitcoin’s Rise Doesn’t Mean the Crypto Pain Is Over",
-    "A Few Tech Stocks Are Winning in the Encryption Warning Aftermath",
-    "Michael Dell wants parents to claim their children's Trump account money — 90% haven't",
-    "Why GDS Holdings Stock Topped the Market Today",
-    "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines.",
-    "Stocks Down Pre-Bell as Traders Await Nvidia CEO's Senate Testimony",
-    "Morgan Stanley’s Mike Wilson Says New ‘Cyclical Bull’ Began in November, Sees S&P 500 Hitting 8,700 as Early as June 2027",
-    "Stock Market Today, Nov. 18: S&P 500 Breaks Key Support as Fed Minutes Signal More Rate Hikes Ahead",
-    "Stocks snap from a $6 trillion washout to a $3.5 trillion surge as Nvidia, Micron, and SpaceX bounce back",
-    "Stock Market Today, Dec. 8: Comcast Jumps on Wolfe Research Upgrade to Outperform",
-    "Stock Market Today: Dow Wavers; Two Healthcare Names Shine In IBD 50 (Live Coverage)",
-    "U.S. stock futures rise in holiday-thinned trade; tech rebound in focus",
-    "Oil Will Slide But Gold Will Shine in 2027, Say These Commodities Pros",
-    "Stocks shrugged off the blue wave overnight — history says don't trust the bounce yet",
-    "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",
-    "S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus",
-    "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-    "The Stock Market Is Closing In on a Streak Seen Only 5 Times in 98 Years. History Says What the Following Year Brought.",
-    "Why bond king Jeffrey Gundlach is steering clear of the AI 'blast radius'",
-    "US stocks end mostly higher and bonds gain as oil drops",
-    "Stock Market Today, Nov. 18: Opendoor Extends Rally for Second Straight Session as Investors Watch Housing",
-    "How major US stock indexes fared Tuesday 12/8/2026",
-    "If the Stock Market Crashes Again, History Shows How Fast Investors Who Kept Buying Got Back to Even",
-    "Wall Street indexes advance as tech rebounds, investors await Fed decision",
-    "Here's What Would Make Me Sour on IBM Stock",
-    "Stock Market Today, Dec. 7: IonQ Rises Following Quantum Computer Deals",
-    "Fed, inflation uncertainties persist after brutal sell-off",
-    "The Nasdaq Composite Is in a Correction, but These 3 Dividend Stocks Are Near 52-Week Highs. Here's Why They're Still Worth Buying Right Now.",
-    "Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much?",
-    "Why Micron Stock Just Jumped",
-    "Morgan Stanley sends a strong signal on where stocks are headed",
-    "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus",
-    "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
-    "2 Growth Stocks That Lagged the S&P 500 in 2026 and Could Lead in 2027",
-    "If You'd Invested $1,000 in an S&P 500 ETF Ahead of the Dot-Com Bubble, Here's What You'd Have Today",
-    "Review & Preview: Tech Turbulence",
-    "The market is ready for a few more rate hikes",
-    "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-    "Cheniere Energy, Roivant Sciences set to join S&P 500 in quarterly rebalance",
-    "Stock market today: Nasdaq, S&P 500 rebound after brutal sell-off as US adds 165K jobs",
-    "Is Teck Resources Stock Increasing Your Market Risk?",
-    "3 Reasons MHK is Risky and 1 Stock to Buy Instead",
-    "Dow Jones Futures Rise; Anthropic IPO Prices High, Palo Alto And Everpure Rally On Earnings",
-    "Hotel101 Global (HBNB) Stock Is Up 13.7% Today Without Company News",
-    "Stock market today: Dow, S&P 500, Nasdaq rally to cap volatile month, Anthropic stock surges as AI trade reignites",
-    "Wall St jumps as oil slide cools inflation worries; Nvidia slumps",
-    "Chevron Stocks Rise 1.06% as Brent Jumps 3.5% on Saudi Refinery Attack Claim",
-    "Crypto’s Worst Week Since June",
-    "Global bonds surge as AI financing rout sends investors fleeing tech",
-    "Stock Market Today, Dec. 4: UiPath Falls After Fourth-Quarter Revenue Guidance Misses Expectations",
-    "X-Energy (XE) Stock Just Lost Its Momentum. Here’s Why",
-    "‘I Hope the Market Goes Down,’ Suze Orman Said 4 Days Before Stocks Fell Almost 3%. Here’s What Selling in the Last Panic Cost a 72-Year-Old With $600,000",
-    "How Low Can First Solar Stock Go?",
-    "Oppenheimer resets Microsoft stock price target after HQ visit",
-    "Twilio (TWLO) Stock Dropped, What Is Driving Attention Now?",
-    "Goldman Sachs is looking for a big year for stocks in 2027",
-    "Stock market today: Dow, S&P 500, Nasdaq futures drop amid encryption fears, with Nvidia CEO hearing ahead",
-    "What Has The Market Missed In Hewlett Packard Enterprise Stock's Drop?",
-    "How Low Can Cipher Digital Stock Go?",
-    "U.S. stock futures turn higher on AI, chips recovery; Fed in focus",
-    "‘A New Cyclical Bull Just Started,’ Morgan Stanley’s Mike Wilson Just Said. Here’s How the Last 35 Bounces Like This One Ended for a 67-Year-Old’s $1 Million in an Index Fund",
-    "Update: US Equity Indexes Rise as Tech Shares Jump Ahead of Nvidia's Quarterly Filing Deadline",
-    "Wall Street just got a December start that's 11 for 11: Chart of the Day",
-    "Warren Buffett turned $10,000 into $700 million — here's how he stacked up with other Wall Street legends",
-    "5 Consumer Staples Stocks Reaching New Highs as Markets Retreat",
-    "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
-    "Asian chip stocks tumble as fresh AI fears deepen technology selloff",
-    "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-    "S&P 500, Nasdaq, Dow End Lower As Anthropic Trading Debut Fails To Provide Adequate Confidence —  ANT, META, AAPL, GME In Focus",
-    "What Put Applied Digital Ahead Of Its Industry?",
-    "The AI Drag on the Stock Market Is Even Worse Than It Looks",
-    "Stock market today: Nasdaq, S&P 500, Dow rise as Nvidia stock recovers, chip stocks rally after CoreWeave earnings",
-    "Adobe (ADBE) Is Down About 31% This Year. Here’s What Citi’s Tyler Radke Sees Next",
-    "Is Snowflake Buying Its Growth With Its Margin?",
-    "Nasdaq, Dow, S&P 500 Futures Gain As Jensen Huang’s Return To Nvidia Sparks $3T Market Rally: SOXS, IBRX, HPE, TSM In Focus",
-    "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag",
-    "Nu Holdings (NU): Why Investors Gave the Stock a Mixed Reception Despite Strong Results?",
-    "Does value investing have a future without Warren Buffett?",
-    "Update: Nasdaq Composite Rallies to Record as AI Trade Lifts Chipmakers",
-    "This Beaten-Down Semiconductor Stock Could Soar in 2027",
-    "Long-term bonds: A safer bet than the S&P 500 if inflation eases?",
-    "Why SailPoint Stock Trounced the Market on Tuesday",
-    "Update: US Equity Indexes Trade Mixed as Technology Helps Offset Sectoral Retreat While Huang Testifies to Senate",
-    "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
-    "ELF Beauty Soars 52% Amid Earnings Beat; Nears Buy Point As Market Crumbles",
-    "Dow, S&P 500, Nasdaq Futures Climb After November Rout, AI Stocks Face A Test As Huang Heads To Congress: BE, LULU, IBRX, RBRK Stocks In Focus",
-    "Kospi Sidecar Triggers as Index Falls Over 4%: Will Wall Street's Drop Spread?",
-    "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-    "Asian shares are mixed after technology stocks led gains on Wall Street",
-    "Exchange-Traded Funds, Equity Futures Mixed Pre-Bell Wednesday as Investors Reassess AI Stocks",
-    "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus",
-    "Vertex Pharmaceuticals Has Turned $10,000 Into $61,660 Over 10 Years. Here's What Could Come Next",
-    "Cheniere Energy and Roivant Sciences to Join the S&P 500. These Stocks Are Leaving.",
-    "Perma Bull Market Strategist Tom Lee Expects the S&P 500 Index to Surge Over 20% in 2027",
-    "Why Bitcoin Is Gaining Again",
-    "Stock Market Today, Nov. 20: Stocks Plunge as AI Trade Unwinds",
-    "Why the markets are being hit with a 'perfect storm' for AI",
-    "Stock Market Today: OpenAI Report Slams Nasdaq, AI Stocks; Biotech Name Tumbles (Live Coverage)",
-    "Stock Market Today, Nov. 19: CoreWeave Falls as Profit-Taking Follows Anthropic IPO Pricing Above Range",
-    "Wall St edges up as AI enthusiasm eases worries over higher oil prices, yields",
-    "The Warning Signs Flashing Red About America’s Unprecedented Bet on AI",
-    "History Says Investing in the Stock Market During a Bear Market Is the Smartest Move You Can Make. Here's Why.",
-    "Stock Market Today, Nov. 18: Nvidia Slips on Strong Results as Succession and China Business Risks Weigh",
-    "AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley's Caron",
-    "Vishay Precision Group (VPG) Stock Is Down 10.9% Today Without Company News",
-    "Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens — Trump Slams Fed’s ‘INSANE’ Rate Policy",
-    "Stock Market: Will S&P 500 Open Up or Down Today?",
     "Why Bitcoin Keeps Falling",
-    "Future Fed rate hike fears hit Dow, S&P 500, and Nasdaq",
+    "This Beaten-Down Semiconductor Stock Could Soar in 2027",
+    "Dow, S&P 500, Nasdaq Futures Climb After November Rout, AI Stocks Face A Test As Huang Heads To Congress: BE, LULU, IBRX, RBRK Stocks In Focus",
+    "Review & Preview: Baby Bounce",
+    "Fed, inflation uncertainties persist after brutal sell-off",
+    "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",
+    "Why stocks had their best Monday since 2020",
+    "Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much?",
+    "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines.",
+    "Stock Market Today, Nov. 16: IREN Slides as Neocloud Weakness and Tech Sector Selling Put Pressure on Shares",
+    "Oppenheimer resets Microsoft stock price target after HQ visit",
+    "Why Bitcoin Is Gaining Again",
+    "Why one Nvidia bull keeps less tech than the S&P 500",
+    "Cheniere Energy, Roivant Sciences set to join S&P 500 in quarterly rebalance",
+    "Wall Street just got a December start that's 11 for 11: Chart of the Day",
+    "Stocks dive on AI financing worries, lifting bonds and dollar",
+    "Update: US Equity Indexes Rise as Tech Shares Jump Ahead of Nvidia's Quarterly Filing Deadline",
+    "Review & Preview: Hawkish Hike",
+    "The Stock Market Is Closing In on a Streak Seen Only 5 Times in 98 Years. History Says What the Following Year Brought.",
+    "Warren Buffett turned $10,000 into $700 million — here's how he stacked up with other Wall Street legends",
+    "Long-term bonds: A safer bet than the S&P 500 if inflation eases?",
+    "Asian shares are mixed after technology stocks led gains on Wall Street",
+    "Cheniere Energy and Roivant Sciences to Join the S&P 500. These Stocks Are Leaving.",
+    "Stock Market Today: OpenAI Report Slams Nasdaq, AI Stocks; Biotech Name Tumbles (Live Coverage)",
+    "‘I Hope the Market Goes Down,’ Suze Orman Said 4 Days Before Stocks Fell Almost 3%. Here’s What Selling in the Last Panic Cost a 72-Year-Old With $600,000",
+    "What Has The Market Missed In Hewlett Packard Enterprise Stock's Drop?",
+    "Wall St jumps as oil slide cools inflation worries; Nvidia slumps",
+    "Stock Market Today: Major Indexes, AI Players Slide After Anthropic's Debut (Live Coverage)",
+    "Stock Market Today, Nov. 20: Stocks Plunge as AI Trade Unwinds",
+    "Kospi Sidecar Triggers as Index Falls Over 4%: Will Wall Street's Drop Spread?",
+    "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag",
+    "Dow Jones Futures Rise; Market Goes On Wild Ride As Nasdaq Slashes Losses",
+    "Wall St edges up as AI enthusiasm eases worries over higher oil prices, yields",
+    "3 Reasons Bitcoin’s Rise Doesn’t Mean the Crypto Pain Is Over",
+    "U.S. stock futures rise in holiday-thinned trade; tech rebound in focus",
+    "The Nasdaq Composite Is in a Correction, but These 3 Dividend Stocks Are Near 52-Week Highs. Here's Why They're Still Worth Buying Right Now.",
+    "If You'd Invested $1,000 in an S&P 500 ETF Ahead of the Dot-Com Bubble, Here's What You'd Have Today",
+    "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus",
+    "U.S. stock futures turn sharply lower as Nscale delay sparks AI funding fears",
+    "S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus",
+    "Morgan Stanley sends a strong signal on where stocks are headed",
+    "Nvidia is about 6% of the S&P 500. If Jensen Huang is ousted, there’s no clear successor — could chaos hit portfolios?",
+    "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
+    "What Put Applied Digital Ahead Of Its Industry?",
+    "Update: Nasdaq Composite Rallies to Record as AI Trade Lifts Chipmakers",
+    "How Low Can Cipher Digital Stock Go?",
+    "Stock market today: Nasdaq, S&P 500 rebound after brutal sell-off as US adds 165K jobs",
+    "X-Energy (XE) Stock Just Lost Its Momentum. Here’s Why",
+    "Cyber Monday and the fight inside the White House over Nvidia",
+    "Wall Street's fear gauge is plummeting, signaling a calmer stock market ahead",
+    "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference",
+    "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance",
+    "ELF Beauty Soars 52% Amid Earnings Beat; Nears Buy Point As Market Crumbles",
+    "Dow Jones Futures: Nasdaq Dives 5.5%, Nvidia, Sandisk, CoreWeave, SpaceX Plunge, But Sell-Off Spreads Beyond AI",
+    "Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens — Trump Slams Fed’s ‘INSANE’ Rate Policy",
+    "‘A New Cyclical Bull Just Started,’ Morgan Stanley’s Mike Wilson Just Said. Here’s How the Last 35 Bounces Like This One Ended for a 67-Year-Old’s $1 Million in an Index Fund",
+    "Bank of America warns a 5-year S&P 500 buying wave is running out of steam",
+    "The Warning Signs Flashing Red About America’s Unprecedented Bet on AI",
+    "Stock Market Today: Dow Wavers; Two Healthcare Names Shine In IBD 50 (Live Coverage)",
+    "Michael Dell wants parents to claim their children's Trump account money — 90% haven't",
+    "The AI Drag on the Stock Market Is Even Worse Than It Looks",
+    "Why the markets are being hit with a 'perfect storm' for AI",
+    "Stocks shrugged off the blue wave overnight — history says don't trust the bounce yet",
+    "S&P 500, Nasdaq, Dow End Lower As Anthropic Trading Debut Fails To Provide Adequate Confidence —  ANT, META, AAPL, GME In Focus",
     "Dow Jones Futures Fall After AI Stocks Tumble; Trump Says 'Not Too Late' For Nvidia Stake",
+    "US Equity Indexes Rise as Jensen Huang's Return to Nvidia Guardrails AI Trade While Investors Slice Growth Exposure This Week",
+    "If the Stock Market Crashes Again, History Shows How Fast Investors Who Kept Buying Got Back to Even",
+    "The market is ready for a few more rate hikes",
+    "Nasdaq, Dow, S&P 500 Futures Gain As Jensen Huang’s Return To Nvidia Sparks $3T Market Rally: SOXS, IBRX, HPE, TSM In Focus",
+    "Stock Market Today: Dow Dives As Nvidia Makes Huang Decision; These AI Plays Plunge (Live Coverage)",
+    "Dow Jones Futures Rise; Anthropic IPO Prices High, Palo Alto And Everpure Rally On Earnings",
+    "Stock Market Today, Nov. 18: Nvidia Slips on Strong Results as Succession and China Business Risks Weigh",
+    "Adobe (ADBE) Is Down About 31% This Year. Here’s What Citi’s Tyler Radke Sees Next",
+    "Sozzi: Anthropic’s IPO Surges; Is AMD’s Pullback a Buy?",
+    "Is Snowflake Buying Its Growth With Its Margin?",
+    "Stock Market Today: Indexes Log Best Thanksgiving Week In 18 Years",
+    "Update: US Equity Indexes Trade Mixed as Technology Helps Offset Sectoral Retreat While Huang Testifies to Senate",
     "Crypto needs a full cryptography overhaul within the next 5 months 'at best'",
-    "U.S. stock futures steady after whipsaw session on Wall St",
-    "Veteran Economist Sends Stark Warning to Stock Market Investors",
+    "Take-Two Stock Fell 6% Before GTA 6 Won GOTY: Will It Rebound?",
+    "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
+    "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+    "Goldman Sachs is looking for a big year for stocks in 2027",
+    "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+    "Why SailPoint Stock Trounced the Market on Tuesday",
+    "Vishay Precision Group (VPG) Stock Is Down 10.9% Today Without Company News",
+    "Vertex Pharmaceuticals Has Turned $10,000 Into $61,660 Over 10 Years. Here's What Could Come Next",
+    "Is Bitcoin a Good Investment for Building Wealth After a 50% Drop?",
+    "US stocks end mostly higher and bonds gain as oil drops",
+    "History Says Investing in the Stock Market During a Bear Market Is the Smartest Move You Can Make. Here's Why.",
+    "Is Teck Resources Stock Increasing Your Market Risk?",
+    "Stock Market: Will S&P 500 Open Up or Down Today?",
+    "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+    "Exchange-Traded Funds, Equity Futures Mixed Pre-Bell Wednesday as Investors Reassess AI Stocks",
+    "Update: US Equity Indexes Rebound, Treasury Yields Rise Following Blowout Jobs Report",
+    "Review & Preview: Tech Turbulence",
+    "Stock Market Today, Dec. 4: UiPath Falls After Fourth-Quarter Revenue Guidance Misses Expectations",
+    "Nu Holdings (NU): Why Investors Gave the Stock a Mixed Reception Despite Strong Results?",
+    "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus",
+    "Why Is CEVA (CEVA) Stock Down Today? AI Chip Selloff Drags Shares",
     "Why SpaceX Stockholders Won’t Like a Tesla Merger",
+    "Twilio (TWLO) Stock Dropped, What Is Driving Attention Now?",
+    "Morgan Stanley’s Mike Wilson Says New ‘Cyclical Bull’ Began in November, Sees S&P 500 Hitting 8,700 as Early as June 2027",
+    "Stocks snap from a $6 trillion washout to a $3.5 trillion surge as Nvidia, Micron, and SpaceX bounce back",
+    "Stock market today: Nasdaq, S&P 500, Dow rise as Nvidia stock recovers, chip stocks rally after CoreWeave earnings",
+    "Why Micron Stock Just Jumped",
+    "The Dividend Aristocrats Demand 25 Straight Years of Raises. SCHD Charges 0.06% and Returned 66.74% Over Five Years to the Aristocrats’ 45.1%",
+    "Future Fed rate hike fears hit Dow, S&P 500, and Nasdaq",
+    "Why bond king Jeffrey Gundlach is steering clear of the AI 'blast radius'",
+    "Stock Market Today, Dec. 7: IonQ Rises Following Quantum Computer Deals",
+    "Asian chip stocks tumble as fresh AI fears deepen technology selloff",
+    "Stock Market Today, Nov. 18: Opendoor Extends Rally for Second Straight Session as Investors Watch Housing",
+    "S&P 500 Plunges, Wall Street Fears Circuit Breaker, Just One Day After Trump Celebrated Record Highs",
+    "Stock Market Today, Nov. 19: CoreWeave Falls as Profit-Taking Follows Anthropic IPO Pricing Above Range",
+    "U.S. stock futures steady after whipsaw session on Wall St",
+    "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High",
+    "U.S. stock futures turn higher on AI, chips recovery; Fed in focus",
+    "Chevron Stocks Rise 1.06% as Brent Jumps 3.5% on Saudi Refinery Attack Claim",
+    "Hotel101 Global (HBNB) Stock Is Up 13.7% Today Without Company News",
+    "Innio NV (INIO) Suddenly Gets Hammered. What Went Wrong?",
+    "How Low Can First Solar Stock Go?",
+    "Wall Street indexes advance as tech rebounds, investors await Fed decision",
+    "Stock market today: Dow, S&P 500, Nasdaq rally to cap volatile month, Anthropic stock surges as AI trade reignites",
+    "Here's What Would Make Me Sour on IBM Stock",
+    "3 Reasons MHK is Risky and 1 Stock to Buy Instead",
+    "If a Stock Market Crash Is Coming, Warren Buffett Says This Is the Best Move Investors Should Make",
+    "Crypto’s Worst Week Since June",
+    "A Few Tech Stocks Are Winning in the Encryption Warning Aftermath",
+    "Three money managers who won't touch crypto, and one who will",
+    "2 Growth Stocks That Lagged the S&P 500 in 2026 and Could Lead in 2027",
+    "Stocks Down Pre-Bell as Traders Await Nvidia CEO's Senate Testimony",
     "MacKenzie Scott Vowed to Give ‘Until the Safe Is Empty’ as She Divorced Jeff Bezos. $26 Billion Later She Still Has $27 Billion. Here’s What Her Pace Would Have Done to a 67-Year-Old’s $1 Million",
-    "Stocks dive on AI financing worries, lifting bonds and dollar"
+    "Why investors should care about the 10-year yield",
+    "Does value investing have a future without Warren Buffett?",
+    "How major US stock indexes fared Tuesday 12/8/2026",
+    "Stock market today: Dow, S&P 500, Nasdaq futures drop amid encryption fears, with Nvidia CEO hearing ahead",
+    "Global bonds surge as AI financing rout sends investors fleeing tech",
+    "Oil Will Slide But Gold Will Shine in 2027, Say These Commodities Pros",
+    "Stock Market Today, Dec. 8: Comcast Jumps on Wolfe Research Upgrade to Outperform",
+    "5 Consumer Staples Stocks Reaching New Highs as Markets Retreat",
+    "Prediction: These 3 Consumer Stocks Will Beat the S&P 500 Over the Next 10 Years",
+    "Stock Market Today, Nov. 18: S&P 500 Breaks Key Support as Fed Minutes Signal More Rate Hikes Ahead",
+    "Why Micron Stock Was Up Today",
+    "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+    "AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley's Caron",
+    "Perma Bull Market Strategist Tom Lee Expects the S&P 500 Index to Surge Over 20% in 2027",
+    "Veteran Economist Sends Stark Warning to Stock Market Investors",
+    "Why GDS Holdings Stock Topped the Market Today"
   ]
 }
